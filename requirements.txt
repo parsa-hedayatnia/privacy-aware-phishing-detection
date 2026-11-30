@@ -1,0 +1,16 @@
+# Model training and detection layer
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+scikit-learn>=1.2
+xgboost>=1.7
+lightgbm>=3.3
+catboost>=1.1
+joblib>=1.2
+psutil>=5.9
+
+# Feature extraction
+tqdm>=4.64
+beautifulsoup4>=4.11
+python-Wappalyzer>=0.3.1
+torch>=1.13

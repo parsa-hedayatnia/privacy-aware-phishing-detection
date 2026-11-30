@@ -1,0 +1,20 @@
+{
+  "name": "privacy-aware-phishing-detection-blockchain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weighted phishing-detection voting contracts and scripts for a permissioned Hyperledger Besu network",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network besu",
+    "vote:single": "hardhat run scripts/votingAutomationSingle.js --network besu",
+    "vote:batch": "hardhat run scripts/votingAutomation.js --network besu"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.0",
+    "dotenv": "^16.4.0"
+  }
+}

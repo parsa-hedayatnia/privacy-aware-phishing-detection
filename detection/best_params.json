@@ -1,0 +1,27 @@
+{
+  "RandomForest": {
+    "clf__max_depth": 40,
+    "clf__max_features": "log2",
+    "clf__n_estimators": 251
+  },
+  "XGBoost": {
+    "clf__learning_rate": 0.3049692657420365,
+    "clf__max_depth": 5,
+    "clf__n_estimators": 584
+  },
+  "LightGBM": {
+    "clf__learning_rate": 0.03930163420191516,
+    "clf__n_estimators": 439,
+    "clf__num_leaves": 111
+  },
+  "CatBoost": {
+    "clf__depth": 6,
+    "clf__iterations": 466,
+    "clf__learning_rate": 0.21497905564763747
+  },
+  "ExtraTrees": {
+    "clf__max_depth": 48,
+    "clf__max_features": "sqrt",
+    "clf__n_estimators": 343
+  }
+}

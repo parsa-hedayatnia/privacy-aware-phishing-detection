@@ -1,0 +1,3 @@
+url,0xORG1_ADDRESS,0xORG2_ADDRESS,0xORG3_ADDRESS,0xORG4_ADDRESS,0xORG5_ADDRESS
+https://phishing.example.com/login/verify,1,1,0,1,1
+https://www.example.org/,0,0,0,1,0
